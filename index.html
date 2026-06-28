@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yan Daniel | Desenvolvedor Full Stack</title>
+    <meta name="description" content="Portfólio de Yan Daniel, estudante de Engenharia de Software e desenvolvedor em formação com foco em Java, Spring Boot, JavaScript, TypeScript, Angular e React.">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="particulas" id="particulas" aria-hidden="true"></div>
+
+    <!-- Cabeçalho com menu de navegação por âncoras -->
+    <header class="cabecalho" id="cabecalho">
+        <a href="#inicio" class="marca" aria-label="Ir para o início">
+            <span class="marca-sigla">YD</span>
+            <span class="marca-texto">Yan Daniel</span>
+        </a>
+
+        <button class="botao-menu" id="botao-menu" type="button" aria-label="Abrir menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="menu" id="menu-principal" aria-label="Menu principal">
+            <a href="#inicio">Início</a>
+            <a href="#sobre-mim">Sobre mim</a>
+            <a href="#formacao">Formação</a>
+            <a href="#portfolio">Portfólio</a>
+            <a href="#contato">Contato</a>
+        </nav>
+
+        <button class="botao-tema" id="botao-tema" type="button">
+            Modo claro
+        </button>
+    </header>
+
+    <main>
+        <!-- Seção inicial de apresentação -->
+        <section class="secao hero" id="inicio">
+            <div class="hero-conteudo reveal">
+                <p class="etiqueta etiqueta-status">Desenvolvedor Full Stack em formação</p>
+
+                <h1>
+                    Olá, eu sou <span class="destaque-texto">Yan Daniel</span>.
+                    Estou construindo minha carreira em tecnologia.
+                </h1>
+
+                <p class="hero-descricao">
+                    Sou formado em Engenharia Civil e atualmente curso Engenharia de Software pela Uninter.
+                    Meu foco é evoluir como desenvolvedor, criando aplicações web bem estruturadas com
+                    Java, Spring Boot, JavaScript, TypeScript, Angular e React.
+                </p>
+
+                <div class="hero-acoes">
+                    <a href="#portfolio" class="botao primario">Ver projetos</a>
+                    <a href="#contato" class="botao secundario">Entrar em contato</a>
+                </div>
+
+                <div class="mini-cards">
+                    <div class="mini-card spotlight-card">
+                        <span class="mini-titulo">Backend</span>
+                        <strong>Java • Spring Boot</strong>
+                    </div>
+
+                    <div class="mini-card spotlight-card">
+                        <span class="mini-titulo">Frontend</span>
+                        <strong>JS • TS • Angular • React</strong>
+                    </div>
+
+                    <div class="mini-card spotlight-card">
+                        <span class="mini-titulo">Objetivo</span>
+                        <strong>Carreira internacional</strong>
+                    </div>
+                </div>
+            </div>
+
+            <aside class="hero-lateral reveal">
+                <figure class="foto-destaque perfil-hero tilt">
+                    <img src="./imagens/yan-2.jpg" alt="Foto de Yan Daniel">
+                </figure>
+
+                <div class="janela-codigo tilt">
+                    <div class="janela-topo">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+
+<pre><code><span class="codigo-roxo">public class</span> Developer {
+    <span class="codigo-roxo">private final</span> String name = <span class="codigo-verde">"Yan Daniel"</span>;
+    <span class="codigo-roxo">private final</span> String goal = <span class="codigo-verde">"International Career"</span>;
+
+    <span class="codigo-roxo">public</span> void build() {
+        studyEveryDay();
+        createCleanCode();
+        developScalableSystems();
+    }
+}</code></pre>
+                </div>
+            </aside>
+        </section>
+
+        <!-- Seção Sobre mim -->
+        <section class="secao destaque" id="sobre-mim">
+            <div class="titulo-secao reveal">
+                <p class="etiqueta">Sobre mim</p>
+                <h2>Formação técnica, criatividade e vontade constante de evoluir.</h2>
+                <p>
+                    Minha trajetória une a base analítica da Engenharia Civil com o aprendizado constante
+                    da Engenharia de Software.
+                </p>
+            </div>
+
+            <div class="sobre-layout">
+                <article class="cartao sobre-texto reveal spotlight-card">
+                    <h3>Quem sou eu</h3>
+                    <p>
+                        Olá! Eu sou Yan Daniel, tenho 29 anos e sou formado em Engenharia Civil.
+                        Atualmente, estou cursando Engenharia de Software pela Uninter e estudando inglês,
+                        com o objetivo de me tornar um excelente desenvolvedor e construir uma carreira
+                        internacional na área de tecnologia.
+                    </p>
+
+                    <h3>Interesses profissionais</h3>
+                    <p>
+                        Tenho grande interesse por desenvolvimento de sistemas, principalmente com Java,
+                        Spring Boot, JavaScript, TypeScript, Angular e React. Minha meta é evoluir
+                        constantemente como desenvolvedor, criando soluções bem estruturadas, com código
+                        limpo e boas práticas de programação.
+                    </p>
+
+                    <h3>Hobbies e personalidade</h3>
+                    <p>
+                        Além da tecnologia, gosto muito de desenhar mangás, jogar games online e ouvir
+                        um bom rock n' roll. Acredito que criatividade, disciplina e aprendizado contínuo
+                        são fundamentais tanto para a vida pessoal quanto para a carreira profissional.
+                    </p>
+
+                    <div class="chips">
+                        <span>Java</span>
+                        <span>Spring Boot</span>
+                        <span>APIs REST</span>
+                        <span>JavaScript</span>
+                        <span>TypeScript</span>
+                        <span>Angular</span>
+                        <span>React</span>
+                        <span>Inglês</span>
+                        <span>Rock n' roll</span>
+                    </div>
+                </article>
+
+                <div class="galeria-pessoal reveal">
+                    <figure class="foto-card grande spotlight-card">
+                        <img src="./imagens/yan-1.jpg" alt="Foto de Yan Daniel">
+                        <figcaption>Estudante de Engenharia de Software em evolução constante.</figcaption>
+                    </figure>
+
+                    <figure class="foto-card spotlight-card">
+                        <img src="./imagens/yan-5.png" alt="Imagem relacionada a desenvolvimento backend">
+                        <figcaption>Foco em backend com Java, Spring Boot e APIs.</figcaption>
+                    </figure>
+
+                    <figure class="foto-card spotlight-card">
+                        <img src="./imagens/yan-4.png" alt="Imagem relacionada a desenvolvimento frontend">
+                        <figcaption>Estudos em frontend com JS, TS, Angular e React.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Formação -->
+        <section class="secao" id="formacao">
+            <div class="titulo-secao reveal">
+                <p class="etiqueta">Formação</p>
+                <h2>Formação acadêmica, cursos complementares e aprendizado contínuo.</h2>
+                <p>
+                    Além da graduação em Engenharia Civil, atualmente direciono meus estudos para
+                    desenvolvimento de software, inglês e tecnologias de programação.
+                </p>
+            </div>
+
+            <div class="formacao-grid">
+                <div class="linha-do-tempo">
+                    <article class="item-linha reveal spotlight-card">
+                        <span class="ponto"></span>
+                        <div>
+                            <h3>Engenharia Civil</h3>
+                            <p>
+                                Graduação em Engenharia Civil pela FacUnicamps, realizada entre
+                                2020 e 2025.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="item-linha reveal spotlight-card">
+                        <span class="ponto"></span>
+                        <div>
+                            <h3>Engenharia de Software</h3>
+                            <p>
+                                Curso superior em andamento pela Uninter, com foco na transição de carreira
+                                para a área de tecnologia e desenvolvimento de sistemas.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="item-linha reveal spotlight-card">
+                        <span class="ponto"></span>
+                        <div>
+                            <h3>Inglês</h3>
+                            <p>
+                                Curso de inglês pela Fluency Academy, iniciado em 2025 e ainda em andamento,
+                                com foco em comunicação e oportunidades internacionais.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+
+                <aside class="painel-stack cartao reveal spotlight-card">
+                    <h3>Cursos complementares</h3>
+                    <p>
+                        Cursos realizados para ampliar minha base técnica em engenharia, produtividade
+                        e desenvolvimento profissional.
+                    </p>
+
+                    <div class="lista-stack">
+                        <span>Revit BIM - Udemy - 27h - 10/2022</span>
+                        <span>AutoCAD 2D e 3D - Udemy - 65h - 06/2020</span>
+                        <span>Coordenação de Obras - Udemy - 12h - 07/2021</span>
+                        <span>Excel Avançado - Microlins - 20h - 08/2020</span>
+                        <span>Eberick Básico e Avançado - Prof. Byl - 18h - 07/2024</span>
+                        <span>Java Backend - Javanauta - Em andamento</span>
+                    </div>
+
+                    <div class="bloco-objetivo">
+                        <h4>Objetivo profissional</h4>
+                        <p>
+                            Tornar-me um excelente desenvolvedor, atuando com sistemas reais, boas práticas,
+                            código limpo e soluções que possam atender empresas no Brasil e em outros países.
+                        </p>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Seção Portfólio -->
+        <section class="secao" id="portfolio">
+            <div class="titulo-secao reveal">
+                <p class="etiqueta">Portfólio</p>
+                <h2>Projetos em desenvolvimento e estudos práticos com Java e Spring Boot.</h2>
+                <p>
+                    Por estar iniciando minha trajetória na área de desenvolvimento de software,
+                    ainda estou construindo meu portfólio, mas já desenvolvo projetos práticos
+                    ligados a backend, usuários, tarefas e notificações.
+                </p>
+            </div>
+
+            <div class="grade-projetos">
+                <article class="projeto reveal spotlight-card">
+                    <img src="./imagens/codigo-1.jpg" alt="Ambiente de programação com vários monitores"> 
+
+                    <div class="conteudo-projeto">
+                        <h3>Agendador de Tarefas</h3>
+                        <p>
+                            Projeto em execução desenvolvido durante meus estudos em Java pela Javanauta.
+                            O sistema permite o cadastro de tarefas, integração com banco de dados,
+                            sistema de usuário e envio de notificações por e-mail.
+                        </p>
+
+                        <div class="tags-projeto">
+                            <span>Java</span>
+                            <span>Spring Boot</span>
+                            <span>API REST</span>
+                            <span>Banco de Dados</span>
+                        </div>
+
+                        <div class="links-projeto">
+                            <a class="botao primario" href="https://github.com/ydsouza7/agendador-tarefas.git" target="_blank" rel="noopener">
+                                Ver repositório
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="projeto reveal spotlight-card">
+                    <img src="./imagens/yan-6.png" alt="Tela de código em um editor">
+
+                    <div class="conteudo-projeto">
+                        <h3>Sistema de Usuário</h3>
+                        <p>
+                            API relacionada ao cadastro e gerenciamento de usuários. O objetivo é praticar
+                            autenticação, organização de camadas, validações, regras de negócio e integração
+                            com outros serviços do sistema.
+                        </p>
+
+                        <div class="tags-projeto">
+                            <span>Java</span>
+                            <span>Spring Security</span>
+                            <span>Usuários</span>
+                            <span>Backend</span>
+                        </div>
+
+                        <div class="links-projeto">
+                            <a class="botao primario" href="https://github.com/ydsouza7/usuario.git" target="_blank" rel="noopener">
+                                Ver repositório
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="projeto reveal spotlight-card">
+                    <img src="./imagens/yan-7.png" alt="Código de aplicação frontend">
+
+                    <div class="conteudo-projeto">
+                        <h3>Sistema de Notificação</h3>
+                        <p>
+                            Projeto voltado para envio de notificações por e-mail, conectado ao ecossistema
+                            do Agendador de Tarefas. A proposta é praticar comunicação entre APIs e automação
+                            de mensagens.
+                        </p>
+
+                        <div class="tags-projeto">
+                            <span>Java</span>
+                            <span>E-mail</span>
+                            <span>Notificações</span>
+                            <span>API</span>
+                        </div>
+
+                        <div class="links-projeto">
+                            <a class="botao primario" href="https://github.com/ydsouza7/notificacao.git" target="_blank" rel="noopener">
+                                Ver repositório
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="projeto reveal spotlight-card">
+                    <img src="./imagens/yan-8.png" alt="Setup de desenvolvimento">
+
+                    <div class="conteudo-projeto">
+                        <h3>Portfólio Pessoal</h3>
+                        <p>
+                            Site pessoal criado com HTML5, CSS3 e JavaScript puro para apresentar minha
+                            trajetória, formação, projetos e canais de contato, atendendo aos requisitos
+                            da atividade prática de Fundamentos da Programação Web.
+                        </p>
+
+                        <div class="tags-projeto">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                            <span>Responsivo</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="galeria-dev reveal">
+                <figure class="cena-dev spotlight-card">
+                    <img src="./imagens/yan-10.png" alt="Código em tela de computador">
+                    <figcaption>Estudos focados em backend, lógica, arquitetura e organização.</figcaption>
+                </figure>
+
+                <figure class="cena-dev spotlight-card">
+                    <img src="./imagens/yan-9.png" alt="Setup de programação">
+                    <figcaption>Construção de aplicações completas com visão Full Stack.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Seção Contato com formulário validado por JavaScript -->
+        <section class="secao" id="contato">
+            <div class="titulo-secao reveal">
+                <p class="etiqueta">Contato</p>
+                <h2>Vamos conversar?</h2>
+                <p>
+                    Entre em contato para falar sobre projetos, oportunidades, desenvolvimento web,
+                    backend Java, frontend moderno ou tecnologia.
+                </p>
+            </div>
+
+            <div class="contato-area">
+                <article class="contato-info cartao reveal spotlight-card">
+                    <figure class="mini-perfil">
+                        <img src="./imagens/yan-3.jpg" alt="Foto de Yan Daniel">
+                    </figure>
+
+                    <h3>Yan Daniel</h3>
+                    <p>
+                        Estudante de Engenharia de Software, formado em Engenharia Civil e desenvolvedor
+                        em formação com foco em Java, Spring Boot, JavaScript, TypeScript, Angular e React.
+                    </p>
+
+                    <div class="dados-contato">
+                        <p><strong>E-mail:</strong> <a href="mailto:Eng.ydsouza@gmail.com">Eng.ydsouza@gmail.com</a></p>
+                        <p><strong>Telefone/WhatsApp:</strong> <a href="tel:+5562991842860">(62) 99184-2860</a></p>
+                        <p><strong>GitHub:</strong> <a href="https://github.com/ydsouza7" target="_blank" rel="noopener">github.com/ydsouza7</a></p>
+                    </div>
+
+                    <div class="chips">
+                        <span>Full Stack</span>
+                        <span>Java</span>
+                        <span>Spring Boot</span>
+                        <span>Angular</span>
+                        <span>React</span>
+                    </div>
+                </article>
+
+                <form class="formulario reveal spotlight-card" id="formulario-contato" novalidate>
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+                    <small class="erro" id="erro-nome"></small>
+
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com">
+                    <small class="erro" id="erro-email"></small>
+
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" rows="6" placeholder="Escreva sua mensagem"></textarea>
+                    <small class="erro" id="erro-mensagem"></small>
+
+                    <button type="submit" class="botao primario">Enviar mensagem</button>
+                    <p class="sucesso" id="mensagem-sucesso" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>© <span id="ano-atual"></span> Yan Daniel. Desenvolvido com HTML5, CSS3 e JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
